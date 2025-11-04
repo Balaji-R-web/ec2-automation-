@@ -2,14 +2,14 @@ pipeline {
     agent any
 
     environment {
-        AWS_ACCESS_KEY_ID     = credentials('aws-access-key')
-        AWS_SECRET_ACCESS_KEY = credentials('aws-secret-key')
+        AWS_ACCESS_KEY_ID     = credentials('aws-accesskey')
+        AWS_SECRET_ACCESS_KEY = credentials('aws-secretkey')
     }
 
     stages {
         stage('Checkout Code') {
             steps {
-                git branch: 'main', url: 'https://github.com/Balaji-R-web/EC2-Automation-Terraform.git'
+                git branch: 'main', url: 'https://github.com/Balaji-R-web/ec2-automation-.git'
             }
         }
 
@@ -38,3 +38,4 @@ pipeline {
         }
     }
 }
+
