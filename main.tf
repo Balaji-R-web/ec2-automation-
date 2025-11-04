@@ -5,7 +5,7 @@ provider "aws" {
 resource "aws_instance" "my_ec2" {
   ami           = "ami-0dee22c13ea7a9a67"
   instance_type = "t2.micro"
-  key_name      = "your-existing-key-name"
+  key_name      = "55"
   tags = {
     Name = "Terraform-EC2"
   }
@@ -13,3 +13,4 @@ resource "aws_instance" "my_ec2" {
 
 
   
+
